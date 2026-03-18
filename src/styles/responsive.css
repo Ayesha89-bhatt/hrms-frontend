@@ -1,0 +1,114 @@
+@media (max-width: 991px) {
+  .app-shell {
+    grid-template-columns: 220px 1fr;
+  }
+
+  .app-content {
+    padding: 24px;
+  }
+
+  .topbar {
+    padding: 18px 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .app-content {
+    padding: 20px 16px;
+  }
+
+  .topbar {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .employee-form-card,
+  .employees-table-card {
+    padding: 18px;
+  }
+
+  .employee-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .employees-table-card__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .employees-table-card__count {
+    width: fit-content;
+  }
+}
+
+@media (max-width: 991px) {
+  .attendance-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .attendance-filters__actions {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .attendance-form-card,
+  .attendance-filters-card,
+  .attendance-table-card {
+    padding: 18px;
+  }
+
+  .attendance-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .attendance-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .attendance-table-card__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .attendance-table-card__count {
+    width: fit-content;
+  }
+}
+
+@media (max-width: 991px) {
+  .dashboard-page__summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .dashboard-page__hero,
+  .dashboard-page__overview-card,
+  .dashboard-page__state-card,
+  .summary-card {
+    padding: 20px;
+  }
+
+  .dashboard-page__hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .summary-card__value {
+    font-size: 1.9rem;
+  }
+
+  .dashboard-page__overview-item {
+    padding: 12px 14px;
+  }
+}

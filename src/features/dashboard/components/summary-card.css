@@ -1,0 +1,40 @@
+.summary-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+}
+
+.summary-card--success {
+  background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%);
+  border-color: #a7f3d0;
+}
+
+.summary-card--danger {
+  background: linear-gradient(135deg, #fef2f2 0%, #ffffff 100%);
+  border-color: #fecaca;
+}
+
+.summary-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary-card__label {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.summary-card__value {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 2.2rem;
+  line-height: 1;
+}

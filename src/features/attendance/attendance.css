@@ -1,0 +1,22 @@
+.attendance-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.attendance-page__header h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.attendance-page__header p {
+  margin-top: 8px;
+  color: var(--color-text-muted);
+  max-width: 760px;
+}
+
+.attendance-page__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}

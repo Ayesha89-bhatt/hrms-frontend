@@ -1,0 +1,22 @@
+.employees-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.employees-page__header h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.employees-page__header p {
+  margin-top: 8px;
+  color: var(--color-text-muted);
+  max-width: 720px;
+}
+
+.employees-page__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}

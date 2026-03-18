@@ -1,0 +1,77 @@
+.attendance-filters-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+}
+
+.attendance-filters-card__header {
+  margin-bottom: 20px;
+}
+
+.attendance-filters-card__header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.attendance-filters-card__header p {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+}
+
+.attendance-filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+}
+
+.attendance-filters__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.attendance-filters__field label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.attendance-filters__field input {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  padding: 12px 14px;
+  outline: none;
+}
+
+.attendance-filters__field input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.attendance-filters__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.attendance-filters__button {
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  font-weight: 600;
+  border: none;
+}
+
+.attendance-filters__button--primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.attendance-filters__button--secondary {
+  background: #e2e8f0;
+  color: var(--color-heading);
+}

@@ -1,0 +1,89 @@
+.employees-table-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+}
+
+.employees-table-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.employees-table-card__header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.employees-table-card__header p {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+}
+
+.employees-table-card__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 96px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.employees-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employees-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.employees-table th,
+.employees-table td {
+  text-align: left;
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.employees-table th {
+  font-size: 0.95rem;
+  color: var(--color-heading);
+  background: #f8fafc;
+}
+
+.employees-table td {
+  color: var(--color-text);
+}
+
+.employees-table__delete-btn {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.employees-table__delete-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.employees-table__empty {
+  color: var(--color-text-muted);
+}
+
+.employees-table__error {
+  color: #b91c1c;
+}

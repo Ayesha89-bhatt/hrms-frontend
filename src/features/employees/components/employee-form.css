@@ -1,0 +1,107 @@
+.employee-form-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+}
+
+.employee-form-card__header {
+  margin-bottom: 20px;
+}
+
+.employee-form-card__header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.employee-form-card__header p {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+}
+
+.employee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.employee-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.employee-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.employee-form__field label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.employee-form__field input {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  padding: 12px 14px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.employee-form__field input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.employee-form__message {
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  font-size: 0.95rem;
+}
+
+.employee-form__message--error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.employee-form__message--success {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.employee-form__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.employee-form__submit {
+  border: none;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  font-weight: 600;
+  min-width: 150px;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.employee-form__submit:hover {
+  opacity: 0.95;
+}
+
+.employee-form__submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
